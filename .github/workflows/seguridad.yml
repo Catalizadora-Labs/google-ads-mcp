@@ -1,0 +1,24 @@
+# Candado de seguridad · una sola fuente para toda la flota: Catalizadora-Labs/ci-seguridad.
+#   secretos      gitleaks sobre los commits que entran (CB-16)
+#   dependencias  crítico o alto sin excepción vigente bloquea (CB-15 · excepciones en .seguridad/)
+#   acciones      toda acción de terceros fijada por SHA (CB-09)
+# El timeout-minutes de cada job vive en el workflow central (un job `uses:` no lo admite).
+name: Seguridad
+
+on:
+  pull_request:
+  push:
+    branches: [hetzner]
+
+concurrency:
+  group: seguridad-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  seguridad:
+    uses: Catalizadora-Labs/ci-seguridad/.github/workflows/seguridad.yml@b2f3285d44913e8d0f8f2b3d4d710bf1c28f92c8 # main
+    with:
+      runner: web

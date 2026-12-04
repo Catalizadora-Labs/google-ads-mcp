@@ -1,0 +1,597 @@
+{
+  "_nota": "Excepciones del candado de dependencias (ci-seguridad). Cada una lleva id, paquete, razon, dueno y vence; vencida, vuelve a bloquear.",
+  "excepciones": [
+    {
+      "id": "GHSA-2qm8-x737-gmw5",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-3jp2-3mrg-2vxc",
+      "paquete": "oauthlib",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-45c3-73f7-pv4m",
+      "paquete": "dnspython",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-537c-gmf6-5ccf",
+      "paquete": "cryptography",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-6v38-4h7w-rj9h",
+      "paquete": "authlib",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-7984-qgvg-3j9c",
+      "paquete": "oauthlib",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-84m7-p3x7-pcfv",
+      "paquete": "mcp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-9m75-vc3g-4x39",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-c73q-w75p-j82v",
+      "paquete": "authlib",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-fm9c-5rcf-2q5p",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-jpxq-7h8p-2q76",
+      "paquete": "joserfc",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-mm57-4v3p-rchx",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-pxh4-856f-4h89",
+      "paquete": "pyjwt",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-qx49-fqc8-xw99",
+      "paquete": "mcp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "GHSA-vvf4-9x63-8xvv",
+      "paquete": "dnspython",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-141",
+      "paquete": "urllib3",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-179",
+      "paquete": "pyjwt",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1805",
+      "paquete": "protobuf",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1810",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1852",
+      "paquete": "python-multipart",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1942",
+      "paquete": "starlette",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1994",
+      "paquete": "urllib3",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1996",
+      "paquete": "urllib3",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-1998",
+      "paquete": "urllib3",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2104",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2105",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2106",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2107",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2108",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2110",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2111",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2112",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2113",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2141",
+      "paquete": "cryptography",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2263",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2281",
+      "paquete": "starlette",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-237",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2476",
+      "paquete": "fastmcp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-249",
+      "paquete": "starlette",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-2528",
+      "paquete": "joserfc",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3036",
+      "paquete": "python-multipart",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3039",
+      "paquete": "python-multipart",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-338",
+      "paquete": "fastmcp",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3455",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3456",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3457",
+      "paquete": "pyasn1",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3481",
+      "paquete": "mcp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3482",
+      "paquete": "mcp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3483",
+      "paquete": "mcp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3545",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3552",
+      "paquete": "cryptography",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-3553",
+      "paquete": "cryptography",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-36",
+      "paquete": "cryptography",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4025",
+      "paquete": "anyio",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4144",
+      "paquete": "pyjwt",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4145",
+      "paquete": "pyjwt",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4149",
+      "paquete": "pyjwt",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4175",
+      "paquete": "urllib3",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4177",
+      "paquete": "urllib3",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4183",
+      "paquete": "pyjwt",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4320",
+      "paquete": "certifi",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4355",
+      "paquete": "authlib",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4356",
+      "paquete": "authlib",
+      "gravedad": "crítico",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4366",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4368",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4389",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4391",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4393",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4394",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4395",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4397",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4398",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4399",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    },
+    {
+      "id": "PYSEC-2026-4400",
+      "paquete": "aiohttp",
+      "gravedad": "alto",
+      "razon": "Línea base del 3-dic-2026: el aviso ya existía cuando se instaló el candado. Se corrige en CB-15 (actualización de dependencias).",
+      "dueno": "infra",
+      "vence": "2027-01-31"
+    }
+  ]
+}
